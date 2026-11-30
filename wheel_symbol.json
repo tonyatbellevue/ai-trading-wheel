@@ -1,11 +1,11 @@
 {
-  "active_symbol": "AMZN",
+  "active_symbol": "F",
   "plan": {
     "from_symbol": "MSFT",
-    "to_symbol": "AMZN",
-    "trigger_date": "2026-11-29",
-    "reason": "health STOP: 现金不足 (需 $95,000, 有 $53,105)",
-    "planned_at": "2026-11-27T17:57:42.223789"
+    "to_symbol": "LHX",
+    "trigger_date": "2026-12-06",
+    "reason": "health STOP: 现金不足 (需 $95,500, 有 $53,105)",
+    "planned_at": "2026-11-30T14:35:36.626247"
   },
   "history": [
     {
@@ -1271,6 +1271,14 @@
       "to": "AMZN",
       "planned_to": "AMZN",
       "reason": "IDLE+profit rotation: AMZN scores +100% above NFLX (账户权益 $102,951 ≥ 上日)"
+    },
+    {
+      "switched_at": "2026-11-30T14:33:06.110482",
+      "from": "AMZN",
+      "to": "F",
+      "planned_to": "AMZN",
+      "reason": "health STOP: 现金不足 (需 $95,000, 有 $53,105)",
+      "rescan_note": "触发时重扫: 原计划 AMZN 已非 top-1，改用 F (score=96.0)"
     }
   ]
 }
