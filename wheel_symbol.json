@@ -1,11 +1,11 @@
 {
-  "active_symbol": "F",
+  "active_symbol": "NFLX",
   "plan": {
     "from_symbol": "MSFT",
     "to_symbol": "F",
     "trigger_date": "2026-12-06",
-    "reason": "health STOP: 现金不足 (需 $95,500, 有 $53,105)",
-    "planned_at": "2026-11-30T14:41:16.146561"
+    "reason": "health STOP: 现金不足 (需 $95,500, 有 $53,435)",
+    "planned_at": "2026-11-30T16:03:33.934027"
   },
   "history": [
     {
@@ -1279,6 +1279,13 @@
       "planned_to": "AMZN",
       "reason": "health STOP: 现金不足 (需 $95,000, 有 $53,105)",
       "rescan_note": "触发时重扫: 原计划 AMZN 已非 top-1，改用 F (score=96.0)"
+    },
+    {
+      "switched_at": "2026-11-30T16:02:37.467855",
+      "from": "F",
+      "to": "NFLX",
+      "planned_to": "NFLX",
+      "reason": "IDLE+profit rotation: NFLX scores +18% above F (账户权益 $102,410 ≥ 上日)"
     }
   ]
 }
