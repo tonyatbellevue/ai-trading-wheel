@@ -2,10 +2,10 @@
   "active_symbol": "NFLX",
   "plan": {
     "from_symbol": "MSFT",
-    "to_symbol": "LHX",
+    "to_symbol": "XOM",
     "trigger_date": "2026-12-06",
     "reason": "health STOP: 现金不足 (需 $92,500, 有 $53,787)",
-    "planned_at": "2026-12-02T18:33:13.169960"
+    "planned_at": "2026-12-02T18:41:36.314373"
   },
   "history": [
     {
