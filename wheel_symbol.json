@@ -2,10 +2,10 @@
   "active_symbol": "NFLX",
   "plan": {
     "from_symbol": "MSFT",
-    "to_symbol": "JNJ",
+    "to_symbol": "PFE",
     "trigger_date": "2026-12-06",
-    "reason": "health STOP: 现金不足 (需 $90,500, 有 $53,711)",
-    "planned_at": "2026-12-03T15:33:00.568696"
+    "reason": "health STOP: 现金不足 (需 $90,500, 有 $53,890)",
+    "planned_at": "2026-12-03T15:49:02.233267"
   },
   "history": [
     {
