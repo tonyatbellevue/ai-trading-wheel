@@ -7657,3 +7657,4 @@ event_at,event_type,symbol,action,contract,strike,expiry,qty,premium,delta,iv,dt
 2026-12-03T15:32:54.748556,exit,MSFT,,MSFT261204C00480000,,,1,,,,,53711.09,100428.09,,,,,,,,148.0,btc_50pct_profit,detected by position_tracker; entry=$2.26
 2026-12-03T15:32:57.682380,skip,NFLX,sell_put,,,,,,,,,53711.09,100435.09,,,,,VIXY=18.53,1,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
 2026-12-03T15:33:00.736528,entry,MSFT,sell_call,MSFT261204C00475000,475.0,2026-12-04,1,1.79,0.2578,,1,53711.09,100426.09,PASS,,,,VIXY=18.54,1,,,,cost_basis=441.13
+2026-12-03T15:41:17.093275,skip,NFLX,sell_put,,,,,,,,,53890.07,100453.07,,,,,VIXY=18.67,1,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
