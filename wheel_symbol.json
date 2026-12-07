@@ -1,11 +1,11 @@
 {
-  "active_symbol": "NFLX",
+  "active_symbol": "LHX",
   "plan": {
     "from_symbol": "MSFT",
-    "to_symbol": "AMZN",
-    "trigger_date": "2026-12-06",
-    "reason": "health STOP: 现金不足 (需 $88,500, 有 $53,890)",
-    "planned_at": "2026-12-04T14:33:19.502904"
+    "to_symbol": "LHX",
+    "trigger_date": "2026-12-13",
+    "reason": "health STOP: 现金不足 (需 $89,500, 有 $54,200)",
+    "planned_at": "2026-12-07T14:37:51.258155"
   },
   "history": [
     {
@@ -1286,6 +1286,14 @@
       "to": "NFLX",
       "planned_to": "NFLX",
       "reason": "IDLE+profit rotation: NFLX scores +18% above F (账户权益 $102,410 ≥ 上日)"
+    },
+    {
+      "switched_at": "2026-12-07T14:34:29.478897",
+      "from": "NFLX",
+      "to": "LHX",
+      "planned_to": "CSCO",
+      "reason": "IV-blocked fallback: NFLX IV rank 29 < 30, rotate to CSCO (IV rank 89)",
+      "rescan_note": "触发时重扫: 原计划 CSCO 已非 top-1，改用 LHX (score=98.6)"
     }
   ]
 }
