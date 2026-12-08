@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-08T17:16:57.186986",
+  "timestamp": "2026-12-08T17:25:17.916066",
   "options": {
     "MSFT261211C00472500": {
       "qty": -1.0,
       "entry": 3.1,
-      "current": 6.8,
+      "current": 6.9,
       "underlying": "MSFT",
       "strike": 472.5,
       "expiry": "2026-12-11",
