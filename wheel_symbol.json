@@ -2,10 +2,10 @@
   "active_symbol": "LHX",
   "plan": {
     "from_symbol": "MSFT",
-    "to_symbol": "JNJ",
+    "to_symbol": "CSCO",
     "trigger_date": "2026-12-13",
-    "reason": "health STOP: 现金不足 (需 $87,000, 有 $54,200)",
-    "planned_at": "2026-12-07T19:41:51.945839"
+    "reason": "health STOP: 现金不足 (需 $90,500, 有 $54,200)",
+    "planned_at": "2026-12-08T14:33:44.517508"
   },
   "history": [
     {
