@@ -1,16 +1,6 @@
 {
-  "timestamp": "2026-12-09T19:24:55.802617",
-  "options": {
-    "MSFT261211C00475000": {
-      "qty": -1.0,
-      "entry": 2.76,
-      "current": 0.88,
-      "underlying": "MSFT",
-      "strike": 475.0,
-      "expiry": "2026-12-11",
-      "type": "C"
-    }
-  },
+  "timestamp": "2026-12-09T19:32:50.787410",
+  "options": {},
   "stocks": {
     "MSFT": {
       "qty": 100.0,
