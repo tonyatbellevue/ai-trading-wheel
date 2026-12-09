@@ -7904,3 +7904,4 @@ event_at,event_type,symbol,action,contract,strike,expiry,qty,premium,delta,iv,dt
 2026-12-09T19:32:59.967488,entry,MSFT,sell_call,MSFT261214C00470000,470.0,2026-12-14,1,2.71,0.2385,,5,53584.72,99098.72,PASS,,,,VIXY=20.01,0,,,,cost_basis=441.13
 2026-12-09T19:41:10.631033,skip,LHX,sell_put,,,,,,,,,53866.7,99185.7,,,,,VIXY=19.80,0,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
 2026-12-09T19:49:03.022944,skip,LHX,sell_put,,,,,,,,,53866.7,99020.7,,,,,VIXY=20.02,0,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
+2026-12-09T19:56:58.508174,skip,LHX,sell_put,,,,,,,,,53866.7,99227.2,,,,,VIXY=19.59,0,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
