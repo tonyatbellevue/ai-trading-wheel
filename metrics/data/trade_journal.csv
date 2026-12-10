@@ -7928,3 +7928,4 @@ event_at,event_type,symbol,action,contract,strike,expiry,qty,premium,delta,iv,dt
 2026-12-10T16:08:52.278394,skip,LHX,sell_put,,,,,,,,,53866.58,98967.58,,,,,VIXY=20.84,0,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
 2026-12-10T16:17:03.409071,skip,LHX,sell_put,,,,,,,,,53866.58,98967.58,,,,,VIXY=20.82,0,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
 2026-12-10T16:24:49.526464,skip,LHX,sell_put,,,,,,,,,53866.58,98875.58,,,,,VIXY=20.93,0,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
+2026-12-10T16:32:55.740904,skip,LHX,sell_put,,,,,,,,,53866.58,98780.08,,,,,VIXY=20.95,0,"[vix_regime] SPY 30d RV 27% > 25% (panic regime, ≈ VIX > 28)",,,filter=other
