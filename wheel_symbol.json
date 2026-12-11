@@ -1,11 +1,11 @@
 {
-  "active_symbol": "LHX",
+  "active_symbol": "AMZN",
   "plan": {
     "from_symbol": "MSFT",
     "to_symbol": "GOOGL",
     "trigger_date": "2026-12-13",
     "reason": "health STOP: 现金不足 (需 $85,000, 有 $53,767)",
-    "planned_at": "2026-12-11T17:25:16.121251"
+    "planned_at": "2026-12-11T19:03:29.031881"
   },
   "history": [
     {
@@ -1294,6 +1294,13 @@
       "planned_to": "CSCO",
       "reason": "IV-blocked fallback: NFLX IV rank 29 < 30, rotate to CSCO (IV rank 89)",
       "rescan_note": "触发时重扫: 原计划 CSCO 已非 top-1，改用 LHX (score=98.6)"
+    },
+    {
+      "switched_at": "2026-12-11T19:02:33.739576",
+      "from": "LHX",
+      "to": "AMZN",
+      "planned_to": "AMZN",
+      "reason": "CAUTION + better alternative (AMZN score +100%)"
     }
   ]
 }
