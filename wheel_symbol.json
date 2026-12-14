@@ -1,11 +1,11 @@
 {
-  "active_symbol": "AMZN",
+  "active_symbol": "PFE",
   "plan": {
     "from_symbol": "MSFT",
-    "to_symbol": "GOOGL",
-    "trigger_date": "2026-12-13",
-    "reason": "health STOP: 现金不足 (需 $85,500, 有 $53,767)",
-    "planned_at": "2026-12-11T20:57:21.254455"
+    "to_symbol": "WMT",
+    "trigger_date": "2026-12-20",
+    "reason": "health STOP: 现金不足 (需 $84,500, 有 $53,767)",
+    "planned_at": "2026-12-14T14:33:46.461178"
   },
   "history": [
     {
@@ -1301,6 +1301,14 @@
       "to": "AMZN",
       "planned_to": "AMZN",
       "reason": "CAUTION + better alternative (AMZN score +100%)"
+    },
+    {
+      "switched_at": "2026-12-14T14:33:14.473854",
+      "from": "AMZN",
+      "to": "PFE",
+      "planned_to": "GOOGL",
+      "reason": "health STOP: 现金不足 (需 $85,500, 有 $53,767)",
+      "rescan_note": "触发时重扫: 原计划 GOOGL 已非 top-1，改用 PFE (score=97.5)"
     }
   ]
 }
