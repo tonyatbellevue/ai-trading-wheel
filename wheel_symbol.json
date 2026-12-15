@@ -2,10 +2,10 @@
   "active_symbol": "PFE",
   "plan": {
     "from_symbol": "MSFT",
-    "to_symbol": "GM",
+    "to_symbol": "LHX",
     "trigger_date": "2026-12-20",
-    "reason": "health STOP: 现金不足 (需 $83,000, 有 $54,209)",
-    "planned_at": "2026-12-15T19:32:58.679147"
+    "reason": "health STOP: 现金不足 (需 $82,500, 有 $54,209)",
+    "planned_at": "2026-12-15T19:41:27.119329"
   },
   "history": [
     {
