@@ -2,10 +2,10 @@
   "active_symbol": "PFE",
   "plan": {
     "from_symbol": "MSFT",
-    "to_symbol": "WMT",
+    "to_symbol": "GM",
     "trigger_date": "2026-12-20",
-    "reason": "health STOP: 现金不足 (需 $83,000, 有 $54,188)",
-    "planned_at": "2026-12-15T16:17:42.502819"
+    "reason": "health STOP: 现金不足 (需 $84,000, 有 $54,188)",
+    "planned_at": "2026-12-15T16:33:48.555148"
   },
   "history": [
     {
