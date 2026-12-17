@@ -96,6 +96,11 @@ COMMISSION_PER_SHARE = 0.005    # 每股手续费
 SLIPPAGE_FACTOR   = 0.001       # 滑点系数
 
 # ── 邮件通知 ────────────────────────────────────────────────────────────────
+# 全局总开关。Wheel 机器人已退役（见 git log: retire wheel bot automation），
+# 所有邮件默认关闭 —— 即使手动跑 email_summary.py / health_check.py 也不会发信。
+# 要临时恢复：EMAIL_ENABLED=true python email_summary.py close
+EMAIL_ENABLED     = os.getenv("EMAIL_ENABLED", "false").strip().lower() in ("1", "true", "yes", "on")
+
 EMAIL_SMTP_SERVER = os.getenv("EMAIL_SMTP_SERVER", "smtp-mail.outlook.com")
 EMAIL_SMTP_PORT   = int(os.getenv("EMAIL_SMTP_PORT", "587"))
 EMAIL_SENDER      = os.getenv("EMAIL_SENDER", "")

@@ -78,6 +78,10 @@ def send_email(subject: str, body_text: str, body_html: str | None = None,
     Returns:
         True 发送成功, False 全部失败（已存到本地队列）
     """
+    if not getattr(settings, "EMAIL_ENABLED", False):
+        logger.info(f"邮件功能已停用 (EMAIL_ENABLED=false)，跳过发送: {subject}")
+        return False
+
     server = settings.EMAIL_SMTP_SERVER
     port = settings.EMAIL_SMTP_PORT
     sender = settings.EMAIL_SENDER
@@ -122,8 +126,12 @@ def retry_failed_emails(max_per_run: int = 5) -> dict:
     Returns:
         {"sent": N, "still_failed": N, "files_processed": [...]}
     """
-    files = sorted(FAILED_DIR.glob("*.json"))[:max_per_run]
     result = {"sent": 0, "still_failed": 0, "files_processed": []}
+    if not getattr(settings, "EMAIL_ENABLED", False):
+        logger.info("邮件功能已停用 (EMAIL_ENABLED=false)，不重放失败队列")
+        return result
+
+    files = sorted(FAILED_DIR.glob("*.json"))[:max_per_run]
 
     for fpath in files:
         try:
